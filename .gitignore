@@ -1,0 +1,33 @@
+# Generated CA directories contain private keys and sensitive material.
+# Never commit these. Archive the root key offline; the intermediate key
+# lives on the YubiKey and is never written to disk.
+ca/
+*/ca/
+
+# Catch-all for any private key or certificate files that land outside
+# a CA directory
+*.key
+*.pem
+*.crt
+*.csr
+*.p12
+*.pfx
+*.der
+
+# OpenSSL CA database files
+index.txt
+index.txt.attr
+index.txt.old
+serial
+serial.old
+crlnumber
+crlnumber.old
+newcerts/
+
+# macOS
+.DS_Store
+
+# Editor swap/backup files
+*.swp
+*.swo
+*~

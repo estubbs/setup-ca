@@ -1,0 +1,23 @@
+# Normalize line endings to LF on commit
+* text=auto eol=lf
+
+# Shell scripts — always LF, mark as text
+*.sh text eol=lf
+
+# Configs — always LF, mark as text
+*.cnf text eol=lf
+*.cfg text eol=lf
+*.ini text eol=lf
+*.editorconfig text eol=lf
+
+# Documentation — always LF, mark as text
+*.md text eol=lf
+
+# Git config files — always LF
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Binary files — no line ending conversion, no diff
+*.der binary
+*.p12 binary
+*.pfx binary
